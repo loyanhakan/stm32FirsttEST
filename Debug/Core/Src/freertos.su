@@ -1,0 +1,6 @@
+../Core/Src/freertos.c:23:13:vApplicationIdleHook	4	static
+../Core/Src/freertos.c:29:13:vApplicationTickHook	4	static
+../Core/Src/freertos.c:35:13:vApplicationStackOverflowHook	16	static,ignoring_inline_asm
+../Core/Src/freertos.c:43:13:vApplicationMallocFailedHook	4	static,ignoring_inline_asm
+../Core/Src/freertos.c:55:6:vApplicationGetIdleTaskMemory	24	static
+../Core/Src/freertos.c:68:6:vApplicationGetTimerTaskMemory	24	static
